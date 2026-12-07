@@ -153,7 +153,7 @@ def main() -> int:
             collected.setdefault(id_, item)
     merged = {**existing, **collected}
     # Track only source items successfully fetched today; do not expire records.
-    output = {"updated_at": datetime.now(SEOUL_TZ).strftime("%Y-%m-%d %H:%M KST"), "notices": sorted(merged.values(), key=lambda n: (n.get("posted_at", ""), n.get("title", "")), reverse=True)}
+    output = {"updated_at": datetime.now(SEOUL_TZ).strftime("%Y-%m-%d %H:%M:%S KST"), "notices": sorted(merged.values(), key=lambda n: (n.get("posted_at", ""), n.get("title", "")), reverse=True)}
     DATA_FILE.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"저장 완료: {len(output['notices'])}개 공고")
     return 0

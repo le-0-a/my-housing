@@ -1,7 +1,9 @@
 const DATA_URL = 'data/notices.json';
+const ACTIONS_URL = 'https://github.com/le-0-a/my-housing/actions/workflows/update-notices.yml';
 const $ = (selector) => document.querySelector(selector);
 let notices = [];
 let activeFilter = 'all';
+let collectionPoll = null;
 const today = new Date(); today.setHours(0,0,0,0);
 const dateValue = (value) => value && value !== '확인 필요' ? new Date(`${value}T00:00:00`) : null;
 function statusOf(item) {
@@ -42,15 +44,46 @@ function draw() {
     return `<article class="card"><div><div class="badges"><span class="badge">${esc(n.agency)}</span><span class="badge type">${esc(n.housing_type || '공공임대')}</span></div><h3>${esc(n.title)}</h3><div class="dates"><span>접수 시작<b>${when(n.application_start)}</b></span><span>접수 마감<b>${when(n.application_end)}</b></span><span>공고일<b>${when(n.posted_at)}</b></span></div></div><span class="status ${state.kind}">${state.label}</span><a class="card-link" href="${esc(n.url)}" target="_blank" rel="noopener">공고 원문 바로가기 ↗</a></article>`;
   }).join('') : '<div class="empty">조건에 맞는 공고가 없습니다.</div>';
 }
-async function loadData(force=false) {
-  const button = $('#refreshButton'); button.disabled = true; button.innerHTML = '<span>↻</span> 불러오는 중';
+async function fetchData() {
+  const response = await fetch(`${DATA_URL}?t=${Date.now()}`, {cache:'no-store'});
+  if (!response.ok) throw new Error('데이터를 불러오지 못했습니다.');
+  return response.json();
+}
+async function loadData() {
   try {
-    const response = await fetch(`${DATA_URL}${force ? `?t=${Date.now()}` : ''}`, {cache:'no-store'});
-    if (!response.ok) throw new Error('데이터를 불러오지 못했습니다.');
-    const data = await response.json(); notices = Array.isArray(data.notices) ? data.notices : [];
+    const data = await fetchData(); notices = Array.isArray(data.notices) ? data.notices : [];
     $('#updatedAt').textContent = data.updated_at || '확인 필요'; draw();
   } catch (error) { $('#listing').innerHTML = `<div class="empty">${esc(error.message)}<br>잠시 후 다시 시도해 주세요.</div>`; }
-  finally { button.disabled = false; button.innerHTML = '<span aria-hidden="true">↻</span> 새로고침'; }
+}
+function startCollection() {
+  const previousUpdate = $('#updatedAt').textContent;
+  window.open(ACTIONS_URL, '_blank', 'noopener,noreferrer');
+  const status = $('#refreshStatus');
+  status.hidden = false;
+  status.textContent = 'GitHub Actions 화면에서 Run workflow를 누르세요. 수집과 배포가 끝나면 이 페이지가 자동으로 갱신됩니다.';
+  if (collectionPoll) clearInterval(collectionPoll);
+  let attempts = 0;
+  collectionPoll = setInterval(async () => {
+    attempts += 1;
+    try {
+      const data = await fetchData();
+      if (data.updated_at && data.updated_at !== previousUpdate) {
+        notices = Array.isArray(data.notices) ? data.notices : [];
+        $('#updatedAt').textContent = data.updated_at;
+        draw();
+        status.textContent = '최신 공고 데이터를 불러왔습니다.';
+        clearInterval(collectionPoll); collectionPoll = null;
+      } else if (attempts >= 75) {
+        status.textContent = '아직 새 데이터가 없습니다. Actions 실행이 완료됐는지 확인한 뒤 새로고침해 주세요.';
+        clearInterval(collectionPoll); collectionPoll = null;
+      }
+    } catch {
+      if (attempts >= 75) {
+        status.textContent = '데이터 확인에 실패했습니다. Actions 실행이 끝난 뒤 페이지를 새로고침해 주세요.';
+        clearInterval(collectionPoll); collectionPoll = null;
+      }
+    }
+  }, 12000);
 }
 $('#filters').addEventListener('click', event => { const button=event.target.closest('button[data-filter]'); if(!button)return; activeFilter=button.dataset.filter; document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b===button)); draw(); });
-$('#sortSelect').addEventListener('change', draw); $('#refreshButton').addEventListener('click', () => loadData(true)); loadData();
+$('#sortSelect').addEventListener('change', draw); $('#refreshButton').addEventListener('click', startCollection); loadData();
