@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-07 23:45 KST",
+  "updated_at": "2026-12-08 00:28:52 KST",
   "notices": [
+    {
+      "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300020605-ccrCnntSysDsCd-03-uppAisTpCd-06-aisTpCd-10-mi-1026",
+      "title": "[정정공고]서울번동3 행복주택 예비입주자 모집",
+      "agency": "LH",
+      "housing_type": "행복주택",
+      "region": "서울",
+      "posted_at": "2026-12-07",
+      "application_start": "확인 필요",
+      "application_end": "2026-09-02",
+      "winner_announcement": "확인 필요",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020605&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
+      "source_status": "접수마감",
+      "updated_at": "2026-12-08"
+    },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300021160-ccrCnntSysDsCd-03-uppAisTpCd-13-aisTpCd-26-mi-1026",
       "title": "[서울지역본부] 26년 4차 청년 매입임대주택 예비입주자 모집공고",
@@ -13,7 +27,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "source_status": "공고중",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300021163-ccrCnntSysDsCd-03-uppAisTpCd-13-aisTpCd-26-mi-1026",
@@ -27,7 +41,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "source_status": "공고중",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-314150",
@@ -41,7 +55,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314150",
       "source_status": "모집중",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300021145-ccrCnntSysDsCd-03-uppAisTpCd-06-aisTpCd-10-mi-1026",
@@ -55,7 +69,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021145&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "source_status": "공고중",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-314144",
@@ -69,7 +83,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=314144",
       "source_status": "모집중",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-313843",
@@ -83,7 +97,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=313843",
       "source_status": "모집중",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300021131-ccrCnntSysDsCd-03-uppAisTpCd-06-aisTpCd-10-mi-1026",
@@ -97,7 +111,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021131&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300021098-ccrCnntSysDsCd-03-uppAisTpCd-06-aisTpCd-10-mi-1026",
@@ -111,7 +125,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021098&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-312339",
@@ -125,7 +139,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=312339",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300020843-ccrCnntSysDsCd-03-uppAisTpCd-13-aisTpCd-26-mi-1026",
@@ -139,7 +153,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020843&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300020807-ccrCnntSysDsCd-03-uppAisTpCd-06-aisTpCd-48-mi-1026",
@@ -153,7 +167,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020807&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300020753-ccrCnntSysDsCd-03-uppAisTpCd-06-aisTpCd-48-mi-1026",
@@ -167,7 +181,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020753&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300020759-ccrCnntSysDsCd-03-uppAisTpCd-13-aisTpCd-26-mi-1026",
@@ -181,7 +195,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020759&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-310258",
@@ -195,7 +209,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=310258",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-310041",
@@ -209,7 +223,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=310041",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-309337",
@@ -223,7 +237,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=309337",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-308446",
@@ -237,7 +251,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=308446",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-310107",
@@ -251,7 +265,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=310107",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-308971",
@@ -265,21 +279,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=308971",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
-    },
-    {
-      "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300020605-ccrCnntSysDsCd-03-uppAisTpCd-06-aisTpCd-10-mi-1026",
-      "title": "[정정공고]서울번동3 행복주택 예비입주자 모집",
-      "agency": "LH",
-      "housing_type": "행복주택",
-      "region": "서울",
-      "posted_at": "2026-08-21",
-      "application_start": "확인 필요",
-      "application_end": "2026-09-02",
-      "winner_announcement": "확인 필요",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020605&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
-      "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-308340",
@@ -293,7 +293,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=308340",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300020577-ccrCnntSysDsCd-03-uppAisTpCd-06-aisTpCd-10-mi-1026",
@@ -307,7 +307,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020577&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-308644",
@@ -321,7 +321,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=308644",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-308231",
@@ -335,7 +335,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=308231",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300020461-ccrCnntSysDsCd-03-uppAisTpCd-13-aisTpCd-26-mi-1026",
@@ -349,7 +349,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020461&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300020314-ccrCnntSysDsCd-03-uppAisTpCd-39-aisTpCd-42-mi-1026",
@@ -363,7 +363,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020314&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300020326-ccrCnntSysDsCd-03-uppAisTpCd-06-aisTpCd-10-mi-1026",
@@ -377,7 +377,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020326&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300020297-ccrCnntSysDsCd-03-uppAisTpCd-39-aisTpCd-42-mi-1026",
@@ -391,7 +391,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020297&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300020232-ccrCnntSysDsCd-03-uppAisTpCd-39-aisTpCd-42-mi-1026",
@@ -405,7 +405,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020232&ccrCnntSysDsCd=03&uppAisTpCd=39&aisTpCd=42&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-306214",
@@ -419,7 +419,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=306214",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-306218",
@@ -433,7 +433,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=306218",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300020210-ccrCnntSysDsCd-03-uppAisTpCd-13-aisTpCd-26-mi-1026",
@@ -447,7 +447,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020210&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300020211-ccrCnntSysDsCd-03-uppAisTpCd-13-aisTpCd-26-mi-1026",
@@ -461,7 +461,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300020211&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-306065",
@@ -475,7 +475,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=306065",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-305240",
@@ -489,7 +489,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=305240",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-304864",
@@ -503,7 +503,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=304864",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300019992-ccrCnntSysDsCd-03-uppAisTpCd-13-aisTpCd-26-mi-1026",
@@ -517,7 +517,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019992&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-304349",
@@ -531,7 +531,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=304349",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300019941-ccrCnntSysDsCd-03-uppAisTpCd-06-aisTpCd-10-mi-1026",
@@ -545,7 +545,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019941&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300019968-ccrCnntSysDsCd-03-uppAisTpCd-06-aisTpCd-10-mi-1026",
@@ -559,7 +559,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019968&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-305517",
@@ -573,7 +573,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=305517",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-304405",
@@ -587,7 +587,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=304405",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-304106",
@@ -601,7 +601,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=304106",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300019890-ccrCnntSysDsCd-03-uppAisTpCd-06-aisTpCd-10-mi-1026",
@@ -615,7 +615,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019890&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-303771",
@@ -629,7 +629,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=303771",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-303656",
@@ -643,7 +643,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=303656",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-303584",
@@ -657,7 +657,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=303584",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-303274",
@@ -671,7 +671,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=303274",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-303238",
@@ -685,7 +685,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=303238",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300019657-ccrCnntSysDsCd-03-uppAisTpCd-06-aisTpCd-08-mi-1026",
@@ -699,7 +699,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019657&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-302479",
@@ -713,7 +713,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=302479",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-302368",
@@ -727,7 +727,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=302368",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300019646-ccrCnntSysDsCd-03-uppAisTpCd-13-aisTpCd-26-mi-1026",
@@ -741,7 +741,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019646&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300019619-ccrCnntSysDsCd-03-uppAisTpCd-13-aisTpCd-26-mi-1026",
@@ -755,7 +755,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019619&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-302646",
@@ -769,7 +769,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=302646",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-301759",
@@ -783,7 +783,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=301759",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-301011",
@@ -797,7 +797,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=301011",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-300255",
@@ -811,7 +811,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=300255",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-299904",
@@ -825,7 +825,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=299904",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300019299-ccrCnntSysDsCd-03-uppAisTpCd-13-aisTpCd-26-mi-1026",
@@ -839,7 +839,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019299&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-299109",
@@ -853,7 +853,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=299109",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-298109",
@@ -867,7 +867,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=298109",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-299475",
@@ -881,7 +881,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=299475",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-299479",
@@ -895,7 +895,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=299479",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-299476",
@@ -909,7 +909,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=299476",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-304699",
@@ -923,7 +923,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=304699",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300019188-ccrCnntSysDsCd-03-uppAisTpCd-13-aisTpCd-26-mi-1026",
@@ -937,7 +937,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019188&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "lh-https-apply-lh-or-kr-lhapply-apply-wt-wrtanc-selectWrtancInfo-do-panId-2015122300019196-ccrCnntSysDsCd-03-uppAisTpCd-13-aisTpCd-26-mi-1026",
@@ -951,7 +951,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300019196&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
       "source_status": "접수마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-296501",
@@ -965,7 +965,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=296501",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-296598",
@@ -979,7 +979,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=296598",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-296645",
@@ -993,7 +993,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=296645",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-295159",
@@ -1007,7 +1007,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=295159",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-294206",
@@ -1021,7 +1021,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=294206",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-292541",
@@ -1035,7 +1035,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=292541",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-292457",
@@ -1049,7 +1049,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=292457",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-290172",
@@ -1063,7 +1063,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=290172",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-290219",
@@ -1077,7 +1077,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=290219",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-289048",
@@ -1091,7 +1091,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=289048",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-288199",
@@ -1105,7 +1105,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=288199",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-287466",
@@ -1119,7 +1119,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=287466",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-285742",
@@ -1133,7 +1133,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=285742",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-283348",
@@ -1147,7 +1147,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=283348",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-282652",
@@ -1161,7 +1161,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=282652",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     },
     {
       "id": "sh-https-www-i-sh-co-kr-main-lay2-program-S1T294C295-www-brd-m-241-view-do-seq-282650",
@@ -1175,7 +1175,7 @@
       "winner_announcement": "확인 필요",
       "url": "https://www.i-sh.co.kr/main/lay2/program/S1T294C295/www/brd/m_241/view.do?seq=282650",
       "source_status": "모집마감",
-      "updated_at": "2026-12-07"
+      "updated_at": "2026-12-08"
     }
   ]
 }

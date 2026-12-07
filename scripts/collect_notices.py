@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+import time
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.parse import urljoin
@@ -15,6 +16,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_FILE = ROOT / "data" / "notices.json"
 BASE = "https://housing.seoul.go.kr"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; SeoulHousingNoticeDashboard/1.0)"}
+SESSION = requests.Session()
+SESSION.headers.update(HEADERS)
 SEOUL_TZ = timezone(timedelta(hours=9))
 
 # SH pages are short and numbered; the LH list contains five pages. Collect extra
@@ -39,6 +42,22 @@ def find_date(text: str) -> str | None:
     return match.group(0).replace(".", "-")
 
 
+def get_page(url: str) -> requests.Response:
+    """Retry transient portal TLS/network failures with short backoff."""
+    for attempt in range(4):
+        try:
+            response = SESSION.get(url, timeout=(15, 45))
+            if response.status_code == 429 or response.status_code >= 500:
+                response.raise_for_status()
+            response.raise_for_status()
+            return response
+        except requests.exceptions.RequestException:
+            if attempt == 3:
+                raise
+            time.sleep(2 ** attempt)
+    raise RuntimeError(f"페이지 요청 실패: {url}")
+
+
 def classify(title: str, category: str) -> str:
     value = f"{title} {category}"
     for pattern, label in [
@@ -56,8 +75,7 @@ def classify(title: str, category: str) -> str:
 
 
 def parse_page(url: str, agency: str) -> list[dict]:
-    response = requests.get(url, headers=HEADERS, timeout=30)
-    response.raise_for_status()
+    response = get_page(url)
     # The portal advertises UTF-8. Its apparent-encoding guess can choose an
     # incompatible legacy Korean codec on some pages and corrupt titles.
     response.encoding = "utf-8"
@@ -133,16 +151,19 @@ def main() -> int:
     failures = []
     for agency, url_template, pages in SOURCES:
         source_rows = []
-        try:
-            for page in range(1, pages + 1):
-                source_rows.extend(parse_page(url_template.format(page=page), agency))
-            if not source_rows:
-                raise ValueError("목록에서 공고를 하나도 읽지 못했습니다")
+        for page in range(1, pages + 1):
+            page_url = url_template.format(page=page)
+            try:
+                source_rows.extend(parse_page(page_url, agency))
+            except Exception as exc:  # keep collecting other pages after a page-level failure
+                failures.append(f"{agency}: {exc}")
+                print(f"{agency} {page}페이지 수집 실패: {exc}", file=sys.stderr)
+        if source_rows:
             collected.update({item["id"]: item for item in source_rows})
             print(f"{agency}: {len(source_rows)}개 공고 수집")
-        except Exception as exc:  # keep previously stored data on source failures
-            failures.append(f"{agency}: {exc}")
-            print(f"{agency} 수집 실패: {exc}", file=sys.stderr)
+        elif not any(failure.startswith(f"{agency}:") for failure in failures):
+            failures.append(f"{agency}: 목록에서 공고를 하나도 읽지 못했습니다")
+            print(f"{agency} 수집 실패: 목록에서 공고를 하나도 읽지 못했습니다", file=sys.stderr)
     if not collected:
         print("모든 기관 수집에 실패했습니다. 기존 JSON을 유지합니다.", file=sys.stderr)
         return 1
